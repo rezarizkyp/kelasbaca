@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelas Baca Anakku Sayang - Belajar Membaca Usia Dini</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Quicksand:wght@700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        /* TEMA WARNA (Bisa Anda ubah di sini) */
+        :root {
+            --bg-muda: #f0f9ff;       /* Biru sangat muda untuk latar belakang */
+            --biru-tua: #1e3a8a;      /* Warna utama teks & navbar (dari logo) */
+            --biru-muda: #38bdf8;     /* Warna sekunder */
+            --orange-aksen: #f97316;  /* Warna tombol utama (dari logo) */
+            --font-judul: 'Quicksand', sans-serif;
+            --font-konten: 'Nunito', sans-serif;
+        }
+
+        body {
+            font-family: var(--font-konten);
+            background-color: var(--bg-muda);
+            color: #334155;
+            scroll-behavior: smooth; /* Efek scroll halus saat menu diklik */
+        }
+
+        h1, h2, h3, .navbar-brand {
+            font-family: var(--font-judul);
+            color: var(--biru-tua);
+        }
+
+        /* NAVBAR STYLING */
+        .navbar {
+            background-color: #ffffff !important;
+            box-shadow: 0 4px 10px rgba(30, 58, 138, 0.05);
+        }
+        .nav-link {
+            color: var(--biru-tua) !important;
+            font-weight: 600;
+            margin: 0 10px;
+            transition: all 0.3s ease;
+        }
+        .nav-link:hover {
+            color: var(--orange-aksen) !important;
+            transform: scale(1.05);
+        }
+
+        /* HERO SECTION */
+        .hero-section {
+            padding: 100px 0 60px;
+            background: linear-gradient(180deg, #ffffff 0%, var(--bg-muda) 100%);
+        }
+        .btn-custom {
+            background-color: var(--orange-aksen);
+            color: white;
+            font-weight: 700;
+            padding: 12px 30px;
+            border-radius: 50px;
+            border: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(249, 115, 22, 0.3);
+        }
+        .btn-custom:hover {
+            background-color: #ea580c;
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        /* CARD LAYANAN & UMUM */
+        .card-layanan {
+            background: #ffffff;
+            border: none;
+            border-radius: 25px;
+            padding: 30px;
+            box-shadow: 0 10px 25px rgba(30, 58, 138, 0.05);
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+        .card-layanan:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(30, 58, 138, 0.1);
+        }
+        .icon-box {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        /* GALERI LAYOUT */
+        .img-galeri {
+            border-radius: 20px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            object-fit: cover;
+            height: 250px;
+            width: 100%;
+        }
+        .img-galeri:hover {
+            transform: scale(1.05);
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: var(--biru-tua);
+            color: #e0f2fe;
+            padding: 60px 0 20px;
+        }
+        footer h5 {
+            color: #ffffff;
+            font-family: var(--font-judul);
+            margin-bottom: 20px;
+        }
+        footer a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#beranda">
+                <img src="logo_kbas.png" alt="Logo" width="100" class="me-2">
+                <div>
+                    <span class="fs-5 fw-bold d-block lh-1">Kelas Baca Anakku Sayang</span>
+                    <small class="fs-6 text-muted" style="font-size: 11px !important;">Solusi Belajar Membaca Anak Usia Dini</small>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse id="navbarNav" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-center">
+                    <li class="nav-item"><a class="nav-link" href="#beranda">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#profil">Profil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#layanan">Layanan</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimoni">Testimoni</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="beranda" class="hero-section">
+        <div class="container mt-5">
+            <div class="row align-items-center text-center text-md-start">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <h1 class="display-4 fw-bold mb-3">Solusi Belajar membaca untuk anak usia dini</h1>
+                    <p class="fs-5 text-muted mb-4">"Belajar membaca untuk anak usia dini" dengan metode yang mudah, biaya murah , dan hasilnya wah</p>
+                    <a href="#kontak" class="btn btn-custom btn-lg"><i class="fa-brands fa-whatsapp me-2"></i>Daftar Kelas Sekarang</a>
+                </div>
+                <div class="col-md-6 text-center">
+                    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="2000">                       
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="pelita_desa.jpg" alt="Anak Membaca" class="img-fluid" style="max-height: 400px; width: 100%; object-fit: cover; border-radius: 20px; animation: float 3s ease-in-out infinite;">
+                            </div>
+
+                            <div class="carousel-item">
+                                <img src="guru.jpg" alt="Aktivitas Kelas Baca" class="img-fluid" style="max-height: 400px; width: 100%; object-fit: cover; border-radius: 20px; animation: float 3s ease-in-out infinite;">
+                            </div>
+
+                            <div class="carousel-item">
+                                <img src="hari_guru.jpg" alt="Keceriaan Anak Belajar" class="img-fluid" style="max-height: 400px; width: 100%; object-fit: cover; border-radius: 20px; animation: float 3s ease-in-out infinite;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="profil" class="py-5 bg-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Profil Kami</h2>
+                <div class="mx-auto" style="width: 60px; height: 5px; background-color: var(--orange-aksen); border-radius: 5px;"></div>
+            </div>
+            
+            <div class="row g-4 align-items-center mb-5">
+                <div class="col-md-6">
+                    <div class="p-4 rounded-4" style="background-color: #f8fafc; border-left: 5px solid var(--biru-muda);">
+                        <h3 class="h4 text-primary mb-3"><i class="fa-solid fa-eye me-2"></i>Visi</h3>
+                        <p>"Menjadi kelas prasekolah yang menghadirkan solusi belajar 
+                            paling mudah, paling hemat, dengan hasil tumbuh kembang literasi anak yang paling memukau (Wah)."</p>
+                    </div>
+                    <div class="p-4 rounded-4 mt-4" style="background-color: #f8fafc; border-left: 5px solid var(--orange-aksen);">
+                        <h3 class="h4 text-warning mb-3"><i class="fa-solid fa-bullseye me-2"></i>Misi</h3>
+                        <ul class="ps-3 mb-0">
+                            <li class="mb-2">Menyediakan metode belajar yang mudah & menyenangkan</li>
+                            <li class="mb-2">Menawarkan layanan pendidikan bermutu dengan biaya terjangkau</li>
+                            <li class="mb-2">Mendampingi si kecil hingga mereka lancar membaca secara mandiri, dan siap memasuki jenjang sekolah dasar dengan penuh percaya diri</li>
+                            <li>Mengembangkan potensi kognitif dan motorik anak</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 text-center">
+                    <div class="p-4 shadow-sm rounded-4 bg-light">
+                        <i class="fa-solid fa-user-tie fa-4x text-muted mb-3"></i>
+                        <h4 class="fw-bold mb-1">Profil Pendiri</h4>
+                        <p class="text-muted small">H. Jazuli Ahmad</p>
+                        <p class="italic">"Pendidikan anak usia dini adalah tentang menyentuh hati mereka sebelum mengisi pikiran mereka. Kami hadir memastikan belajar terasa seperti bermain."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="layanan" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Program Belajar Ceria</h2>
+                <p class="text-muted">Kurikulum ramah anak yang dirancang khusus sesuai tahap perkembangannya.</p>
+                <div class="mx-auto" style="width: 60px; height: 5px; background-color: var(--orange-aksen); border-radius: 5px;"></div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="card-layanan text-center">
+                        <div class="icon-box bg-primary-subtle text-primary mx-auto">
+                            <i class="fa-solid fa-book-open-reader"></i>
+                        </div>
+                        <h4 class="fw-bold h5">Membaca</h4>
+                        <p class="small text-muted">Pengenalan huruf, suku kata, dan kalimat hingga metode cerita/p>
+                        <a href="https://wa.me/6281234567890?text=Halo%20Admin,%20saya%20tertarik%20dengan%20Program%20Membaca" class="btn btn-sm btn-outline-primary rounded-pill mt-2">Tanya Program</a>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card-layanan text-center">
+                        <div class="icon-box bg-success-subtle text-success mx-auto">
+                            <i class="fa-solid fa-pen-fancy"></i>
+                        </div>
+                        <h4 class="fw-bold h5">Menulis</h4>
+                        <p class="small text-muted">Melatih anak untuk bisa menulis sendiri</p>
+                        <a href="https://wa.me/6281234567890?text=Halo%20Admin,%20saya%20tertarik%20dengan%20Program%20Menulis" class="btn btn-sm btn-outline-success rounded-pill mt-2">Tanya Program</a>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card-layanan text-center">
+                        <div class="icon-box bg-warning-subtle text-warning mx-auto">
+                            <i class="fa-solid fa-arrow-up-1-9"></i>
+                        </div>
+                        <h4 class="fw-bold h5">Berhitung</h4>
+                        <p class="small text-muted">Matematika dasar, pengenalan angka, dan konsep jumlah memakai benda/alat peraga menarik.</p>
+                        <a href="https://wa.me/6281234567890?text=Halo%20Admin,%20saya%20tertarik%20dengan%20Program%20Berhitung" class="btn btn-sm btn-outline-warning rounded-pill mt-2">Tanya Program</a>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card-layanan text-center">
+                        <div class="icon-box bg-info-subtle text-info mx-auto">
+                            <i class="fa-solid fa-comments"></i>
+                        </div>
+                        <h4 class="fw-bold h5">Bahasa Inggris</h4>
+                        <p class="small text-muted">Kosakata dasar (*English vocabulary*), bernyanyi dan percakapan sederhana.</p>
+                        <a href="https://wa.me/6281234567890?text=Halo%20Admin,%20saya%20tertarik%20dengan%20Program%20Inggris" class="btn btn-sm btn-outline-info rounded-pill mt-2">Tanya Program</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeri" class="py-5 bg-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Galeri Kegiatan</h2>
+                <p class="text-muted">Momen keceriaan dan keseruan belajar anak-anak di kelas.</p>
+                <div class="mx-auto" style="width: 60px; height: 5px; background-color: var(--orange-aksen); border-radius: 5px;"></div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4 col-6">
+                    <img src="pawai_kemerdekaan.JPG" alt="Kegiatan 1" class="img-galeri">
+                    <p class="small text-muted" style="text-align: center; font-size: 18px;"">Pawai menyambut hari kemerdekaan RI</p>
+                </div>
+                <div class="col-md-4 col-6">
+                    <img src="guru.jpg" alt="Kegiatan 2" class="img-galeri">
+                    <p class="small text-muted" style="text-align: center; font-size: 18px;"">Guru Kelas Baca Anakku Sayang</p>
+                </div>
+                <div class="col-md-4 col-6">
+                    <img src="belajar2.png" alt="Kegiatan 3" class="img-galeri">
+                    <p class="small text-muted" style="text-align: center; font-size: 18px;"">Foto bersama sebelum mulai belajar</p>
+                </div>
+                <div class="col-md-4 col-6">
+                    <img src="tari.jpg" alt="Kegiatan 1" class="img-galeri">
+                    <p class="small text-muted" style="text-align: center; font-size: 18px;"">Penampilan tari kreasi saat Hari Guru</p>
+                </div>
+                <div class="col-md-4 col-6">
+                    <img src="hari_guru.jpg" alt="Kegiatan 1" class="img-galeri">
+                    <p class="small text-muted" style="text-align: center; font-size: 18px;"">Hari guru 2025</p>
+                </div>
+                <div class="col-md-4 col-6">
+                    <img src="tahfidz.jpg" alt="Kegiatan 1" class="img-galeri">
+                    <p class="small text-muted" style="text-align: center; font-size: 18px;"">Penampilan tahfidz saat Hari Guru</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimoni" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Kata Orang Tua</h2>
+                <div class="mx-auto" style="width: 60px; height: 5px; background-color: var(--orange-aksen); border-radius: 5px;"></div>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div id="testiCarousel" class="carousel slide p-4 rounded-4 bg-white shadow-sm" data-bs-ride="carousel">
+                        <div class="carousel-inner text-center py-4">
+                            <div class="carousel-item active">
+                                <p class="fs-5 italic">"Metodenya menyenangkan sekali! Anak saya yang tadinya malas belajar membaca, sekarang malah sering ambil buku sendiri sebelum tidur."</p>
+                                <h6 class="fw-bold text-primary mt-3 mb-0">— Bunda Kayla</h6>
+                            </div>
+                            <div class="carousel-item">
+                                <p class="fs-5 italic">"Anak saya suka sekali sesi berhitungnya, gurunya penyabar dan menggunakan alat peraga warna-warni yang bikin anak betah."</p>
+                                <h6 class="fw-bold text-primary mt-3 mb-0">— Bunda Arkan</h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak"></section>
+    <footer>
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-md-4">
+                    <h5 class="fw-bold text-white">Kelas Baca Anakku Sayang</h5>
+                    <p class="small text-white-50">Wadah belajar literasi dan numerasi anak usia dini dengan metode yang mudah dan menyenangkan</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Hubungi Kami</h5>
+                    <p class="small mb-2"><i class="fa-brands fa-whatsapp text-success me-2"></i> <a href="https://wa.me/6281234567890">0812-3456-7890</a></p>
+                    <p class="small mb-2"><i class="fa-brands fa-instagram text-danger me-2"></i> <a href="#">@kelasbacaanakkusayang_</a></p>
+                    <p class="small"><i class="fa-solid fa-envelope text-warning me-2"></i> kelasanakkusayang@gmail.com</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Lokasi</h5>
+                    <p class="small text-white-50"><i class="fa-solid fa-location-dot text-danger me-2"></i> Jl. M.Kahfi 1, Gg. Keranji RT 003/ RW 06, Ciganjur, Jagakarsa, Jakarta Selatan</p>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <div class="text-center text-white-50 small mt-3">
+                <p class="mb-0">&copy; 2026 Kelas Baca Anakku Sayang. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
